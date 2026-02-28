@@ -1,0 +1,25 @@
+{
+  "name": "server",
+  "type": "module",
+  "scripts": {
+    "start": "bun run main.ts",
+    "db:bootstrap": "bun run scripts/bootstrap-db.ts",
+    "typecheck": "tsc",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/bun": "1",
+    "@types/pg": "^8.16.0",
+    "drizzle-kit": "^0.31.9",
+    "tsx": "^4.21.0",
+    "typescript": "5"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "drizzle-orm": "^0.45.1",
+    "drizzle-typebox": "^0.3.3",
+    "elysia": "1",
+    "pg": "^8.19.0",
+    "resend": "^6.9.2"
+  }
+}

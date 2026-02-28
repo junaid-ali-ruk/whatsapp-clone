@@ -1,0 +1,6 @@
+/.agents
+.env*
+/.env
+/*.md
+/*.lock
+/node_modules
